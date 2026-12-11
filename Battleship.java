@@ -75,6 +75,8 @@ class Battleship {
                 row = sc.nextInt();
                 if (row >= 1 && row <= 9)// условие чтобы не ввели больше чем 9 или меньше чем 1
                     break;
+                else
+                    continue;
             }
             if (display[row][col] == 'S')//Если эта точка уже была выбрана
                 System.out.println("This point already was chosen");
@@ -102,7 +104,7 @@ class Battleship {
             int colS = 0;
 
             for (; ; ) {
-                System.out.println("Where to shoot(A-E): ");
+                System.out.println("Where to shoot(A-I): ");
                 String colShoot = sc.next().toUpperCase();
                 if (colShoot.equals("A") || colShoot.equals("B") || colShoot.equals("C") || colShoot.equals("D") || colShoot.equals("E")||colShoot.equals("F")||colShoot.equals("G")||colShoot.equals("H")||colShoot.equals("I")) {
                     colS = colShoot.charAt(0) - 'A' + 1;
@@ -113,7 +115,7 @@ class Battleship {
 
             //Теперь строки
             for (; ; ) {
-                System.out.println("Where do you want to place your ship(1-5): ");
+                System.out.println("Where to shoot(1-9): ");
                 rowS = sc.nextInt();
                 if (rowS >= 1 && rowS <= 9)
                     break;
